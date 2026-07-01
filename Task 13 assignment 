@@ -1,0 +1,425 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPd+Iv9ubEAUO60ZN3nWVD7",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/aartisolunke8-glitch/Array_numpy.py/blob/main/Task%2013%20assignment%20\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "YQsvlAuQ-BD9",
+        "outputId": "5ac29e15-b88d-4b80-e05d-90edf66db866"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[10 20 30 40 50]\n",
+            "(5,)\n",
+            "int64\n",
+            "[[1 2 3]\n",
+            " [4 5 6]\n",
+            " [7 8 9]]\n",
+            "(3, 3)\n",
+            "int64\n"
+          ]
+        }
+      ],
+      "source": [
+        "\n",
+        "import numpy as np\n",
+        "\n",
+        "a = np.array([10,20,30,40,50])\n",
+        "b = np.array([[1,2,3],[4,5,6],[7,8,9]])\n",
+        "\n",
+        "print(a)\n",
+        "print(a.shape)\n",
+        "print(a.dtype)\n",
+        "\n",
+        "print(b)\n",
+        "print(b.shape)\n",
+        "print(b.dtype)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "import numpy as np\n",
+        "\n",
+        "print(np.zeros(8))\n",
+        "print(np.ones((4,4)))\n",
+        "print(np.zeros((3,3)))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "IVPHK36s-LhU",
+        "outputId": "857ae81d-4f5f-482c-f6a6-012a34ab855b"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[0. 0. 0. 0. 0. 0. 0. 0.]\n",
+            "[[1. 1. 1. 1.]\n",
+            " [1. 1. 1. 1.]\n",
+            " [1. 1. 1. 1.]\n",
+            " [1. 1. 1. 1.]]\n",
+            "[[0. 0. 0.]\n",
+            " [0. 0. 0.]\n",
+            " [0. 0. 0.]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "import numpy as np\n",
+        "\n",
+        "print(np.arange(0,21))\n",
+        "print(np.arange(10,51,2))\n",
+        "print(np.arange(5,101,5))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "tiy5Ub2p-Qqg",
+        "outputId": "9210ddad-cf55-4b9f-9b42-b1d197f69e79"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20]\n",
+            "[10 12 14 16 18 20 22 24 26 28 30 32 34 36 38 40 42 44 46 48 50]\n",
+            "[  5  10  15  20  25  30  35  40  45  50  55  60  65  70  75  80  85  90\n",
+            "  95 100]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "import numpy as np\n",
+        "\n",
+        "a = np.linspace(0,5,10)\n",
+        "b = np.linspace(-10,10,15)\n",
+        "\n",
+        "print(a)\n",
+        "print(len(a))\n",
+        "\n",
+        "print(b)\n",
+        "print(len(b))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Po_tPY9D-hc2",
+        "outputId": "419a2402-c2c5-4110-c889-0b7108c3ddde"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[0.         0.55555556 1.11111111 1.66666667 2.22222222 2.77777778\n",
+            " 3.33333333 3.88888889 4.44444444 5.        ]\n",
+            "10\n",
+            "[-10.          -8.57142857  -7.14285714  -5.71428571  -4.28571429\n",
+            "  -2.85714286  -1.42857143   0.           1.42857143   2.85714286\n",
+            "   4.28571429   5.71428571   7.14285714   8.57142857  10.        ]\n",
+            "15\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "import numpy as np\n",
+        "\n",
+        "print(np.random.rand(10))\n",
+        "\n",
+        "print(np.random.randn(3,3))\n",
+        "\n",
+        "print(np.random.randint(10,51,(4,5)))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "yOcyqDqa-o2i",
+        "outputId": "9841830b-8063-4a52-8f82-701529af5931"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[0.99137957 0.48751094 0.11436841 0.71554955 0.17775968 0.79732622\n",
+            " 0.32909179 0.64082369 0.53835271 0.0768071 ]\n",
+            "[[-0.32946979 -1.72762845 -0.85635715]\n",
+            " [-0.35118735  0.643508    1.45179762]\n",
+            " [-0.81626529 -0.24865554 -0.54886767]]\n",
+            "[[19 17 30 17 37]\n",
+            " [35 49 16 25 21]\n",
+            " [22 12 14 14 49]\n",
+            " [32 39 49 28 42]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "import numpy as np\n",
+        "\n",
+        "v1 = np.array([2,4,6,8])\n",
+        "v2 = np.array([1,3,5,7])\n",
+        "\n",
+        "print(v1+v2)\n",
+        "print(v1-v2)\n",
+        "print(v1*v2)\n",
+        "print(np.dot(v1,v2))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "nwYFhUJ1-32z",
+        "outputId": "b83a6e56-8723-46fe-acdd-a9f1f40efa10"
+      },
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[ 3  7 11 15]\n",
+            "[1 1 1 1]\n",
+            "[ 2 12 30 56]\n",
+            "100\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "import numpy as np\n",
+        "\n",
+        "A = np.array([[1,2,3],[4,5,6],[7,8,9]])\n",
+        "B = np.array([[9,8,7],[6,5,4],[3,2,1]])\n",
+        "\n",
+        "print(A+B)\n",
+        "print(np.dot(A,B))\n",
+        "print(A*B)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "1nTYa1mD-9Jx",
+        "outputId": "1ba23cbb-75ce-4f45-f321-d41aaa88c5a9"
+      },
+      "execution_count": 7,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[[10 10 10]\n",
+            " [10 10 10]\n",
+            " [10 10 10]]\n",
+            "[[ 30  24  18]\n",
+            " [ 84  69  54]\n",
+            " [138 114  90]]\n",
+            "[[ 9 16 21]\n",
+            " [24 25 24]\n",
+            " [21 16  9]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "import numpy as np\n",
+        "\n",
+        "a = np.random.randint(1,101,(4,4))\n",
+        "\n",
+        "print(a)\n",
+        "print(a.shape)\n",
+        "print(a.ndim)\n",
+        "print(a.size)\n",
+        "print(a.dtype)\n",
+        "print(a.min())\n",
+        "print(a.max())"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "MEK10Qoj_Dmn",
+        "outputId": "d992b77f-17de-4567-e09a-177df74c179e"
+      },
+      "execution_count": 8,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[[59 77 20 92]\n",
+            " [50 22 79  9]\n",
+            " [48 91 18 59]\n",
+            " [34 49 65 59]]\n",
+            "(4, 4)\n",
+            "2\n",
+            "16\n",
+            "int64\n",
+            "9\n",
+            "92\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "import numpy as np\n",
+        "\n",
+        "a = np.random.randint(1,51,20)\n",
+        "b = a.reshape(4,5)\n",
+        "\n",
+        "print(b)\n",
+        "print(b.sum())\n",
+        "print(b.mean())\n",
+        "print(b.std())\n",
+        "print(b.max(axis=1))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "os31oa7w_G0n",
+        "outputId": "ca9014c9-3ba6-4033-94f8-d413845d9e8d"
+      },
+      "execution_count": 9,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[[ 9 21 43 39 46]\n",
+            " [34  1 50 25 27]\n",
+            " [ 6  7 49 41 50]\n",
+            " [44 35 28 19  7]]\n",
+            "581\n",
+            "29.05\n",
+            "16.066969222600758\n",
+            "[46 50 50 44]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "import numpy as np\n",
+        "\n",
+        "try:\n",
+        "    n = int(input(\"Enter number: \"))\n",
+        "\n",
+        "    a = np.random.randint(10,101,n)\n",
+        "\n",
+        "    print(a)\n",
+        "    print(np.mean(a))\n",
+        "    print(np.median(a))\n",
+        "    print(np.std(a))\n",
+        "    print(np.min(a))\n",
+        "    print(np.max(a))\n",
+        "\n",
+        "    if n % 2 == 0:\n",
+        "        b = a.reshape(2,n//2)\n",
+        "        print(b)\n",
+        "        print(np.sum(b,axis=1))\n",
+        "    else:\n",
+        "        print(\"Cannot reshape\")\n",
+        "\n",
+        "except:\n",
+        "    print(\"Invalid Input\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "nX9qZ6xy_Nve",
+        "outputId": "79b1936a-f2fb-4a7b-ca56-8937d748e529"
+      },
+      "execution_count": 10,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter number: 5\n",
+            "[48 79 38 30 65]\n",
+            "52.0\n",
+            "48.0\n",
+            "17.854971296532515\n",
+            "30\n",
+            "79\n",
+            "Cannot reshape\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
